@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat</title>
+  <link href="join.css" rel="stylesheet">
+  <link href="//netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.0/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+  <div class="vertical-center">
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-md-4 col-md-offset-4 well">
+          <h1 class="text-center">Join Chat</h1>
+
+          <form action="../Chat/chat.html">
+            <div class="form-group">
+              <label for="name">Enter Name: </label>
+              <div class="input-group">
+                <span class="input-group-addon">
+                <i class="glyphicon glyphicon-user"></i>
+                </span>
+                <input class="form-control" name="username" id="username" type="text" autocomplete="off" autofocus>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="room">Enter Room: </label>
+            
+              <div class="input-group">
+                <span class="input-group-addon">
+                  <i class="glyphicon glyphicon-comment"></i>
+                </span>
+                <input class="form-control" name="room" id="roomname" type="text">
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <input class="btn btn-primary btn-block" id="submit" type="submit" value="Submit">
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+<script src="/socket.io/socket.io.js"></script>
+<script src="../js/join.js"></script>
+</body>
+</html>

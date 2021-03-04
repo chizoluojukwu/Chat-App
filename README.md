@@ -7,13 +7,13 @@ I don't know long this project will last for but right now, it's the main thing 
 
 - [X] Add a login page
 - [x] Add a chatroom page
-- []  Add user roles
-- []  Add sidebar that shows how many users are in the chat room
-- []  Make a landing page
-- []  More features
+- [  ]  Add user roles
+- [  ]  Add sidebar that shows how many users are in the chat room
+- [  ]  Make a landing page
+- [  ]  More features
 
 # BACK-END
-- [] Add a DataBase
+- [  ] Add a DataBase
 - [x] Add messaging system
-- [] Maintain user roles
-- [] More features 
+- [  ] Maintain user roles
+- [  ] More features 

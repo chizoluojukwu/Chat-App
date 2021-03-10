@@ -117,3 +117,7 @@ input:checked + .slider:after {
     background-color: black;
     color: white;
 }
+.list-group-items {
+    background: black;
+    color: white;
+}

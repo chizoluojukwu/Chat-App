@@ -19,21 +19,23 @@ logout.addEventListener("click", e => {
 })
 
 function darkMode() {
-    let dark = document.querySelector(".container-fluid").classList.toggle("dark-theme")
+    var dark = document.querySelector(".container-fluid").classList.toggle("dark-theme")
     document.body.style = "background-color: rgb(34, 27, 46);"
     document.querySelector("#dropDown").style = "background-color: black; color:white;"
-
+    
     if(!dark) {
         document.body.style = "background-color: white;"
         document.querySelector("#dropDown").style = "background-color: white;"
+        document.querySelector(".list-group-item").style = "background: white; color: white;"
         console.log("not in dark mode")
+
     }
-    let messagesMode = document.querySelector(".list-group-item")
+    
+    var messagesMode = document.querySelector(".list-group-item")
     if(messagesMode) {
-        messagesMode.style = "background-color: black; color: white; border: 10px, solid, white;"
+        messagesMode.style = "background: black; color: white; border: 10px, solid, white;"
     }
 }
-
 
 btn.addEventListener("click", e => {
     e.preventDefault()

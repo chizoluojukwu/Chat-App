@@ -11,35 +11,37 @@ body {
 .leftSidebar {
     margin: 0;
     border: 1px solid rgba(158, 157, 157, 0.795);
-    width: 13%;
-    height:unset;
-    padding: 20px;
+    width: 11%;
+    height:100%;
+    padding: 30px;
     float: left;
+    /* display:flex; */
+    
+    box-sizing: content-box;
     background: white;
-    position: relative;  
+    position: fixed;  
     z-index: 1;
+    
 }
 
 .links {
-    position:inherit;
+    position:initial; /* inherit*/
     padding: 40px;
     width: 3%;
     color: red;
     left: 60px;
     font-size: 20px;
+    
+    box-sizing: border-box;
+    display: flex;
+    flex-direction:row-reverse;
+    justify-content: space-around;
 }
 
 .leftSidebar .links a:hover {
     background-color: rgba(0, 89, 255, 0.582);
 }
 
-.leftSidebar .li {
-    box-sizing: border-box;
-    /* background: black; */
-    display: flex;
-    flex-direction:row-reverse;
-    justify-content: space-between;
-}
 
 
 /* Content */

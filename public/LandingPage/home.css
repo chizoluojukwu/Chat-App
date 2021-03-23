@@ -134,7 +134,7 @@ body {
     display: flex;
     flex-direction: column;
     border: 1px gray;
-    overflow-y: auto;
+    overflow:hidden;
 }
 
 .post {
@@ -142,4 +142,19 @@ body {
     padding: 15px;
     display: flex;
     flex-direction: column;
+    background-color: rgba(223, 213, 213, 0.925);
+    width: max-content;
+    border: 1px solid black;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+
+/* Like button */
+
+.likeBtn {
+    width: 50px;
+    height: 30px;
+    /* border-radius: 50%; */
+    /* color: black; */
 }
